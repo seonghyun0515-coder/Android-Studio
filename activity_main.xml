@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@drawable/login">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="250dp">
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="0">
+    <TextView
+        android:id="@+id/textV1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="아이디: "
+        android:textSize="25sp"
+        android:layout_marginLeft="60dp"
+        android:textColor="#FFFFFF"/>
+    <EditText
+        android:id="@+id/edtId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="ID를 입력해 주세요."
+        android:textSize="25sp"
+        android:backgroundTint="#FFFFFF"
+        />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="0">
+    <TextView
+        android:id="@+id/textV2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="비밀번호: "
+        android:textSize="25sp"
+        android:layout_marginLeft="60dp"
+        android:textColor="#FFFFFF"/>
+    <EditText
+        android:id="@+id/edtPe"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Pw를 입력해 주세요."
+        android:password="true"
+        android:textSize="25sp"
+        android:backgroundTint="#FFFFFF"
+        />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="15dp">
+
+    </LinearLayout>
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1">
+
+    <Button
+        android:id="@+id/mainLoginBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="90dp"
+        android:background="@android:color/transparent"
+        android:text="로그인 /"
+        android:textSize="30sp"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/mainJoinBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:textColor="#FFFFFF"
+        android:text="회원가입"
+        android:textSize="30sp" />
+</LinearLayout>
+
+</LinearLayout>
